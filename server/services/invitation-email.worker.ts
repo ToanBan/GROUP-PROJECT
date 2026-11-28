@@ -1,6 +1,7 @@
 import type { Channel, ConfirmChannel, ConsumeMessage } from "amqplib";
 import amqp from "amqplib";
 import nodemailer, { type Transporter } from "nodemailer";
+import { OAuth2Client } from "google-auth-library";
 import type { PrismaClient } from "@prisma/client";
 import type { AppConfig } from "../config/env";
 import { decryptInvitationToken, hashInvitationToken } from "../utils/invitation-tokens";
@@ -40,9 +41,36 @@ function logFailure(context: string, error: unknown): void {
   console.error({ context, errorName, errorCode }, "Invitation email worker operation failed");
 }
 
+/**
+ * Sends through the Gmail REST API (HTTPS, port 443) instead of SMTP, for hosts that
+ * block outbound SMTP ports. Nodemailer still builds the MIME message; we only post it.
+ */
+function createGmailApiTransport(gmail: NonNullable<AppConfig["gmail"]>): Transporter {
+  const auth = new OAuth2Client(gmail.clientId, gmail.clientSecret);
+  auth.setCredentials({ refresh_token: gmail.refreshToken });
+  return nodemailer.createTransport({
+    name: "gmail-api",
+    version: "1.0.0",
+    send(mail, callback) {
+      mail.message.build()
+        .then((raw) => auth.request<{ id: string }>({
+          url: "https://gmail.googleapis.com/gmail/v1/users/me/messages/send",
+          method: "POST",
+          data: { raw: raw.toString("base64url") },
+          timeout: 30_000,
+        }))
+        .then((response) => callback(null, {
+          envelope: mail.message.getEnvelope(),
+          messageId: response.data.id,
+        }))
+        .catch((error: unknown) => callback(error instanceof Error ? error : new Error(String(error)), undefined as never));
+    },
+  });
+}
+
 function createTransport(config: AppConfig): Transporter {
-  if (!config.smtpHost || !config.smtpFrom) {
-    throw new Error("SMTP_HOST and SMTP_FROM must be configured for invitation delivery");
+  if (!config.smtpFrom || (!config.smtpHost && !config.gmail)) {
+    throw new Error("SMTP_FROM and either SMTP_HOST or the GMAIL_* variables must be configured for invitation delivery");
   }
   if (!config.rabbitMqUrl) {
     throw new Error("RABBITMQ_URL must be configured for invitation delivery");
@@ -50,6 +78,8 @@ function createTransport(config: AppConfig): Transporter {
   if (!config.invitationTokenEncryptionKey) {
     throw new Error("INVITATION_TOKEN_ENCRYPTION_KEY must be configured for invitation delivery");
   }
+
+  if (config.gmail) return createGmailApiTransport(config.gmail);
 
   const port = config.smtpPort ?? 587;
   return nodemailer.createTransport({

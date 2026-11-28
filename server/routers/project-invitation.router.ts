@@ -3,6 +3,7 @@ import { Router, type RequestHandler } from "express";
 import rateLimit from "express-rate-limit";
 import type { PrismaClient } from "@prisma/client";
 import type { AppConfig } from "../config/env";
+import { hasEmailTransport } from "../utils/email-transport";
 import { createProjectInvitationController } from "../controllers/project-invitation.controller";
 import { createAuthMiddleware, createSameOriginMiddleware } from "../middlewares/auth.middleware";
 import { ProjectInvitationService } from "../services/project-invitation.service";
@@ -67,8 +68,7 @@ function requireEmailDeliveryConfiguration(config: AppConfig): RequestHandler {
   return (_request, _response, next) => {
     if (
       !config.rabbitMqUrl
-      || !config.smtpHost
-      || !config.smtpFrom
+      || !hasEmailTransport(config)
       || !config.invitationTokenEncryptionKey
     ) {
       next(new AppError(

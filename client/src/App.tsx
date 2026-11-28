@@ -1851,7 +1851,7 @@ function App() {
               <li><span><Icon name="users" size={14} /></span><div><b>Chỉ thành viên nhóm</b><small>mới xem được không gian đồ án của bạn</small></div></li>
             </ul>
 
-            <p className="au-terms">Bằng việc tiếp tục, bạn đồng ý với <button type="button">Điều khoản sử dụng</button> và <button type="button">Chính sách quyền riêng tư</button>.</p>
+            <p className="au-terms">Bằng việc tiếp tục, bạn đồng ý với <button type="button">Điều khoản sử dụng</button> và <button type="button" onClick={() => window.open('/privacy.html', '_blank', 'noopener')}>Chính sách quyền riêng tư</button>.</p>
           </div>
         </section>
       </main>

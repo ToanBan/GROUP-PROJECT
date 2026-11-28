@@ -23,6 +23,10 @@ const environmentSchema = z.object({
   SMTP_PASSWORD: optionalValue(z.string().min(1)),
   SMTP_FROM: optionalValue(z.email()),
   SMTP_SECURE: optionalValue(z.enum(["true", "false"])),
+  // Gmail API over HTTPS: an alternative to SMTP for hosts that block SMTP ports (e.g. Render free).
+  GMAIL_CLIENT_ID: optionalValue(z.string().trim().min(1)),
+  GMAIL_CLIENT_SECRET: optionalValue(z.string().trim().min(1)),
+  GMAIL_REFRESH_TOKEN: optionalValue(z.string().trim().min(1)),
   INVITATION_TOKEN_ENCRYPTION_KEY: optionalValue(
     z.string().regex(/^[A-Za-z0-9+/]{43}=$/, "Must be a base64-encoded 32-byte key"),
   ),
@@ -45,6 +49,7 @@ export type AppConfig = {
   smtpPassword?: string;
   smtpFrom?: string;
   smtpSecure?: boolean;
+  gmail?: { clientId: string; clientSecret: string; refreshToken: string };
   invitationTokenEncryptionKey?: string;
 };
 
@@ -80,6 +85,10 @@ export function parseEnvironment(environment: NodeJS.ProcessEnv = process.env): 
   if (Boolean(value.SMTP_USER) !== Boolean(value.SMTP_PASSWORD)) {
     throw new Error("SMTP_USER and SMTP_PASSWORD must be configured together");
   }
+  const gmailValues = [value.GMAIL_CLIENT_ID, value.GMAIL_CLIENT_SECRET, value.GMAIL_REFRESH_TOKEN];
+  if (gmailValues.some(Boolean) && !gmailValues.every(Boolean)) {
+    throw new Error("GMAIL_CLIENT_ID, GMAIL_CLIENT_SECRET and GMAIL_REFRESH_TOKEN must be configured together");
+  }
   if (
     value.INVITATION_TOKEN_ENCRYPTION_KEY
     && Buffer.from(value.INVITATION_TOKEN_ENCRYPTION_KEY, "base64").length !== 32
@@ -104,6 +113,9 @@ export function parseEnvironment(environment: NodeJS.ProcessEnv = process.env): 
     smtpPassword: value.SMTP_PASSWORD,
     smtpFrom: value.SMTP_FROM,
     smtpSecure: value.SMTP_SECURE === undefined ? undefined : value.SMTP_SECURE === "true",
+    gmail: value.GMAIL_CLIENT_ID && value.GMAIL_CLIENT_SECRET && value.GMAIL_REFRESH_TOKEN
+      ? { clientId: value.GMAIL_CLIENT_ID, clientSecret: value.GMAIL_CLIENT_SECRET, refreshToken: value.GMAIL_REFRESH_TOKEN }
+      : undefined,
     invitationTokenEncryptionKey: value.INVITATION_TOKEN_ENCRYPTION_KEY,
   };
 }
