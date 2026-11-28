@@ -7,6 +7,9 @@ import './theme.css'
 import './admin-theme.css'
 import './home.css'
 import './auth.css'
+import { installScrollMotionGuard } from './motion'
+
+installScrollMotionGuard()
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>

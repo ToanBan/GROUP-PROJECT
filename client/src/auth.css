@@ -168,7 +168,7 @@
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
-  animation: hm-gradient-pan 6s linear infinite;
+  background-position: 30% 50%; /* static: panning repainted the heading every frame */
 }
 
 .au-showcase-copy p {
@@ -301,8 +301,10 @@
 
 .au-progress i {
   display: block;
-  width: 0;
+  width: 100%;
   height: 100%;
+  transform: scaleX(0.08);
+  transform-origin: left center;
   border-radius: inherit;
   background: linear-gradient(90deg, #818cf8, #f0abfc);
   box-shadow: 0 0 12px rgba(240, 171, 252, 0.7);
@@ -1032,10 +1034,10 @@
   cursor: pointer;
   box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.25), 0 18px 36px -14px rgba(99, 70, 229, 0.8);
   transition: transform 0.35s var(--hm-spring), box-shadow 0.35s var(--hm-ease);
-  animation: hm-gradient-pan 6s ease infinite;
 }
 
 .cp-submit:hover:not(:disabled) {
+  animation: hm-gradient-pan 6s ease infinite;
   transform: translateY(-2px);
   box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.25), 0 26px 46px -16px rgba(99, 70, 229, 0.9);
 }
@@ -1086,10 +1088,11 @@
 
 @keyframes au-width { to { width: var(--w); } }
 
+/* scaleX instead of width: runs on the compositor, no layout/paint per frame. */
 @keyframes au-progress {
-  0% { width: 8%; }
-  60%, 85% { width: 72%; }
-  100% { width: 8%; }
+  0% { transform: scaleX(0.08); }
+  60%, 85% { transform: scaleX(0.72); }
+  100% { transform: scaleX(0.08); }
 }
 
 @keyframes au-card-in {
