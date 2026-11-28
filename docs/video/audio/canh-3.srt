@@ -1,0 +1,36 @@
+1
+00:00:00,100 --> 00:00:07,844
+Mọi công việc nằm trên một bảng, chia theo bốn trạng thái: chưa làm, đang làm, chờ duyệt và đã xong.
+
+2
+00:00:07,794 --> 00:00:11,612
+Tiến độ chung và việc quá hạn luôn hiện ở phía trên.
+
+3
+00:00:11,612 --> 00:00:18,052
+Khi giao việc, trưởng nhóm chọn người phụ trách, mức ưu tiên, hạn hoàn thành và độ khó.
+
+4
+00:00:18,052 --> 00:00:24,873
+Độ khó rất quan trọng: việc dễ tính một điểm, trung bình hai, khó ba và rất khó năm điểm.
+
+5
+00:00:24,873 --> 00:00:28,107
+Đây là cơ sở để tính đóng góp sau này.
+
+6
+00:00:28,107 --> 00:00:30,905
+Thành viên tự cập nhật tiến độ.
+
+7
+00:00:30,905 --> 00:00:33,759
+Làm xong thì gửi lên chờ duyệt.
+
+8
+00:00:33,759 --> 00:00:38,718
+Chỉ trưởng nhóm mới duyệt hoàn thành, nên điểm công việc luôn được kiểm soát.
+
+9
+00:00:38,718 --> 00:00:44,207
+Bạn có thể xem dạng danh sách, dạng lịch, và trao đổi ngay trong từng công việc.
+

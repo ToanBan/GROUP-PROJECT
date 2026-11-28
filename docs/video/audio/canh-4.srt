@@ -1,0 +1,20 @@
+1
+00:00:00,100 --> 00:00:04,026
+Đến ngày bảo vệ, không cần làm slide từ đầu.
+
+2
+00:00:03,976 --> 00:00:07,794
+Bấm "Xuất PowerPoint" và chọn một giao diện.
+
+3
+00:00:07,794 --> 00:00:12,482
+Bản trình bày gồm tổng quan dự án và toàn bộ công việc đã hoàn thành.
+
+4
+00:00:12,482 --> 00:00:15,838
+Tải xong, bấm vào file để mở ngay.
+
+5
+00:00:15,838 --> 00:00:22,305
+Trang bìa, tổng quan và các công việc đã hoàn thành đều được trình bày sẵn theo đúng template bạn chọn.
+

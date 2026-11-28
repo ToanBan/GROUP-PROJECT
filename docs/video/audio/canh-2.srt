@@ -1,0 +1,12 @@
+1
+00:00:00,100 --> 00:00:04,542
+Trưởng nhóm tạo đồ án chỉ với tên, môn học và hạn nộp.
+
+2
+00:00:04,492 --> 00:00:07,604
+Sau đó mời các thành viên bằng email.
+
+3
+00:00:07,604 --> 00:00:13,188
+Danh sách lời mời đã gửi hiện ngay bên dưới, ai nhận lời mời là vào thẳng nhóm.
+

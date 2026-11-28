@@ -1,0 +1,5 @@
+ALTER TABLE "projects"
+    ADD COLUMN "course" TEXT NOT NULL DEFAULT '';
+
+ALTER TABLE "projects"
+    ALTER COLUMN "course" DROP DEFAULT;

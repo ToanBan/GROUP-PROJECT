@@ -1,0 +1,156 @@
+{
+  "project": {
+    "name": "Các yếu tố ảnh hưởng đến quyết định mua sắm trực tuyến của sinh viên",
+    "description": "Nghiên cứu các yếu tố tác động đến hành vi mua sắm trực tuyến của sinh viên TP.HCM và đề xuất giải pháp cho doanh nghiệp thương mại điện tử.",
+    "courseName": "Nghiên cứu Marketing",
+    "courseCode": "MKT301",
+    "university": "Trường Đại học ABC",
+    "faculty": "Khoa Quản trị Kinh doanh",
+    "teamName": "Nhóm 07",
+    "lecturer": "ThS. Trần Thị Bình",
+    "presentationDate": "2026-12-18",
+    "technologies": {
+      "tools": [
+        "SPSS 26",
+        "Google Forms",
+        "Excel"
+      ]
+    }
+  },
+  "members": [
+    {
+      "id": "u1",
+      "fullName": "Nguyễn Thị Mai",
+      "studentId": "22010011",
+      "role": "Nhóm trưởng"
+    },
+    {
+      "id": "u2",
+      "fullName": "Trần Văn Khoa",
+      "studentId": "22010012",
+      "role": "Thành viên"
+    },
+    {
+      "id": "u3",
+      "fullName": "Lê Hoàng Yến",
+      "studentId": "22010013",
+      "role": "Thành viên"
+    },
+    {
+      "id": "u4",
+      "fullName": "Phạm Gia Bảo",
+      "studentId": "22010014",
+      "role": "Thành viên"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "t1",
+      "title": "Chọn đề tài và lập đề cương",
+      "assigneeId": "u1",
+      "status": "done",
+      "category": "Cơ sở lý thuyết",
+      "dueDate": "2026-09-10",
+      "completedAt": "2026-09-09"
+    },
+    {
+      "id": "t2",
+      "title": "Tổng quan tài liệu về hành vi tiêu dùng",
+      "assigneeId": "u2",
+      "status": "done",
+      "category": "Cơ sở lý thuyết",
+      "dueDate": "2026-09-20",
+      "completedAt": "2026-09-19"
+    },
+    {
+      "id": "t3",
+      "title": "Xây dựng mô hình nghiên cứu",
+      "assigneeId": "u1",
+      "status": "done",
+      "category": "Cơ sở lý thuyết",
+      "dueDate": "2026-09-28",
+      "completedAt": "2026-09-30"
+    },
+    {
+      "id": "t4",
+      "title": "Thiết kế bảng hỏi khảo sát",
+      "assigneeId": "u3",
+      "status": "done",
+      "category": "Khảo sát",
+      "dueDate": "2026-10-05",
+      "completedAt": "2026-10-04"
+    },
+    {
+      "id": "t5",
+      "title": "Khảo sát 300 sinh viên",
+      "assigneeId": "u3",
+      "status": "done",
+      "category": "Khảo sát",
+      "dueDate": "2026-10-20",
+      "completedAt": "2026-10-18"
+    },
+    {
+      "id": "t6",
+      "title": "Làm sạch dữ liệu khảo sát",
+      "assigneeId": "u4",
+      "status": "done",
+      "category": "Phân tích dữ liệu",
+      "dueDate": "2026-10-25",
+      "completedAt": "2026-10-25"
+    },
+    {
+      "id": "t7",
+      "title": "Kiểm định Cronbach's Alpha",
+      "assigneeId": "u4",
+      "status": "done",
+      "category": "Phân tích dữ liệu",
+      "dueDate": "2026-11-02",
+      "completedAt": "2026-11-01"
+    },
+    {
+      "id": "t8",
+      "title": "Phân tích nhân tố khám phá EFA",
+      "assigneeId": "u4",
+      "status": "in_progress",
+      "category": "Phân tích dữ liệu",
+      "dueDate": "2026-11-15",
+      "completedAt": null
+    },
+    {
+      "id": "t9",
+      "title": "Hồi quy tuyến tính đa biến",
+      "assigneeId": "u2",
+      "status": "in_progress",
+      "category": "Phân tích dữ liệu",
+      "dueDate": "2026-11-25",
+      "completedAt": null
+    },
+    {
+      "id": "t10",
+      "title": "Đề xuất giải pháp cho doanh nghiệp",
+      "assigneeId": "u1",
+      "status": "todo",
+      "category": "Đề xuất giải pháp",
+      "dueDate": "2026-12-05",
+      "completedAt": null
+    },
+    {
+      "id": "t11",
+      "title": "Viết báo cáo tổng hợp",
+      "assigneeId": "u2",
+      "status": "todo",
+      "category": "Báo cáo",
+      "dueDate": "2026-12-12",
+      "completedAt": null
+    },
+    {
+      "id": "t12",
+      "title": "Thiết kế slide thuyết trình",
+      "assigneeId": "u3",
+      "status": "todo",
+      "category": "Báo cáo",
+      "dueDate": "2026-12-15",
+      "completedAt": null
+    }
+  ]
+}

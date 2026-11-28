@@ -1,0 +1,48 @@
+1
+00:00:00,100 --> 00:00:04,325
+Khi đồ án gần xong, trưởng nhóm mở đánh giá chéo.
+
+2
+00:00:04,275 --> 00:00:09,234
+Ngày đóng được chọn trực tiếp trên lịch, đến hạn hệ thống sẽ tự đóng.
+
+3
+00:00:09,234 --> 00:00:13,378
+Mỗi thành viên chấm từ một đến năm sao cho các bạn khác.
+
+4
+00:00:13,378 --> 00:00:18,052
+Chấm thấp thì bắt buộc ghi lý do, và mọi phiếu đều ẩn danh.
+
+5
+00:00:18,052 --> 00:00:22,944
+Trưởng nhóm theo dõi ai đã nộp, ai chưa nộp ngay trên bảng quản lý.
+
+6
+00:00:22,944 --> 00:00:27,400
+Khi đủ phiếu, chỉ cần bấm đóng đánh giá và xác nhận.
+
+7
+00:00:27,400 --> 00:00:32,414
+Nếu cần, vẫn có thể mở lại, các phiếu đã nộp được giữ nguyên.
+
+8
+00:00:32,414 --> 00:00:39,289
+Tỷ lệ đóng góp được tính tám mươi phần trăm từ công việc theo độ khó, và hai mươi phần trăm từ đánh giá chéo.
+
+9
+00:00:39,289 --> 00:00:44,234
+Trưởng nhóm nhập điểm của cả nhóm, hệ thống gợi ý điểm cho từng người.
+
+10
+00:00:44,234 --> 00:00:47,251
+Kiểm tra lại, rồi chốt điểm.
+
+11
+00:00:47,251 --> 00:00:52,876
+Điểm đã chốt vẫn có thể mở khóa để sửa, và mọi thay đổi đều được ghi nhật ký.
+
+12
+00:00:52,876 --> 00:00:56,001
+Minh bạch và công bằng cho tất cả.
+

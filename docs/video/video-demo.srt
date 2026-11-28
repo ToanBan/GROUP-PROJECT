@@ -1,0 +1,139 @@
+1
+00:00:00,700 --> 00:00:07,561
+Làm đồ án nhóm, khó nhất không phải là code, mà là chia việc cho công bằng và chấm điểm cho đúng người.
+
+2
+00:00:07,511 --> 00:00:12,049
+"Đồ án Nhóm" giúp bạn làm cả hai, trên cùng một nơi.
+
+3
+00:00:12,049 --> 00:00:16,424
+Hãy cùng xem một đồ án đi từ lúc giao việc đến lúc chốt điểm.
+
+4
+00:00:19,040 --> 00:00:23,482
+Trưởng nhóm tạo đồ án chỉ với tên, môn học và hạn nộp.
+
+5
+00:00:23,432 --> 00:00:26,544
+Sau đó mời các thành viên bằng email.
+
+6
+00:00:26,544 --> 00:00:32,128
+Danh sách lời mời đã gửi hiện ngay bên dưới, ai nhận lời mời là vào thẳng nhóm.
+
+7
+00:00:34,740 --> 00:00:42,484
+Mọi công việc nằm trên một bảng, chia theo bốn trạng thái: chưa làm, đang làm, chờ duyệt và đã xong.
+
+8
+00:00:42,434 --> 00:00:46,252
+Tiến độ chung và việc quá hạn luôn hiện ở phía trên.
+
+9
+00:00:46,252 --> 00:00:52,692
+Khi giao việc, trưởng nhóm chọn người phụ trách, mức ưu tiên, hạn hoàn thành và độ khó.
+
+10
+00:00:52,692 --> 00:00:59,513
+Độ khó rất quan trọng: việc dễ tính một điểm, trung bình hai, khó ba và rất khó năm điểm.
+
+11
+00:00:59,513 --> 00:01:02,747
+Đây là cơ sở để tính đóng góp sau này.
+
+12
+00:01:02,747 --> 00:01:05,545
+Thành viên tự cập nhật tiến độ.
+
+13
+00:01:05,545 --> 00:01:08,399
+Làm xong thì gửi lên chờ duyệt.
+
+14
+00:01:08,399 --> 00:01:13,358
+Chỉ trưởng nhóm mới duyệt hoàn thành, nên điểm công việc luôn được kiểm soát.
+
+15
+00:01:13,358 --> 00:01:18,847
+Bạn có thể xem dạng danh sách, dạng lịch, và trao đổi ngay trong từng công việc.
+
+16
+00:01:21,470 --> 00:01:25,396
+Đến ngày bảo vệ, không cần làm slide từ đầu.
+
+17
+00:01:25,346 --> 00:01:29,164
+Bấm "Xuất PowerPoint" và chọn một giao diện.
+
+18
+00:01:29,164 --> 00:01:33,852
+Bản trình bày gồm tổng quan dự án và toàn bộ công việc đã hoàn thành.
+
+19
+00:01:33,852 --> 00:01:37,208
+Tải xong, bấm vào file để mở ngay.
+
+20
+00:01:37,208 --> 00:01:43,675
+Trang bìa, tổng quan và các công việc đã hoàn thành đều được trình bày sẵn theo đúng template bạn chọn.
+
+21
+00:01:46,290 --> 00:01:50,515
+Khi đồ án gần xong, trưởng nhóm mở đánh giá chéo.
+
+22
+00:01:50,465 --> 00:01:55,424
+Ngày đóng được chọn trực tiếp trên lịch, đến hạn hệ thống sẽ tự đóng.
+
+23
+00:01:55,424 --> 00:01:59,568
+Mỗi thành viên chấm từ một đến năm sao cho các bạn khác.
+
+24
+00:01:59,568 --> 00:02:04,242
+Chấm thấp thì bắt buộc ghi lý do, và mọi phiếu đều ẩn danh.
+
+25
+00:02:04,242 --> 00:02:09,134
+Trưởng nhóm theo dõi ai đã nộp, ai chưa nộp ngay trên bảng quản lý.
+
+26
+00:02:09,134 --> 00:02:13,590
+Khi đủ phiếu, chỉ cần bấm đóng đánh giá và xác nhận.
+
+27
+00:02:13,590 --> 00:02:18,604
+Nếu cần, vẫn có thể mở lại, các phiếu đã nộp được giữ nguyên.
+
+28
+00:02:18,604 --> 00:02:25,479
+Tỷ lệ đóng góp được tính tám mươi phần trăm từ công việc theo độ khó, và hai mươi phần trăm từ đánh giá chéo.
+
+29
+00:02:25,479 --> 00:02:30,424
+Trưởng nhóm nhập điểm của cả nhóm, hệ thống gợi ý điểm cho từng người.
+
+30
+00:02:30,424 --> 00:02:33,441
+Kiểm tra lại, rồi chốt điểm.
+
+31
+00:02:33,441 --> 00:02:39,066
+Điểm đã chốt vẫn có thể mở khóa để sửa, và mọi thay đổi đều được ghi nhật ký.
+
+32
+00:02:39,066 --> 00:02:42,191
+Minh bạch và công bằng cho tất cả.
+
+33
+00:02:44,810 --> 00:02:50,244
+Chia việc rõ ràng, theo dõi tiến độ, xuất slide và chấm điểm công bằng.
+
+34
+00:02:50,194 --> 00:02:54,542
+Đồ án Nhóm, đồng hành cùng nhóm bạn đến ngày bảo vệ.
+
+35
+00:02:54,542 --> 00:02:57,993
+Bắt đầu đồ án tiếp theo của bạn ngay hôm nay.
