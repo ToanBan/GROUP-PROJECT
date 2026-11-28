@@ -7,6 +7,7 @@ import { prisma } from "./config/prisma";
 import type { TaskCommentPublisher } from "./models/task-comment";
 import { createTaskCommentRealtime } from "./realtime/task-comments";
 import { AuthService } from "./services/auth.service";
+import { startKeepAlive } from "./utils/keep-alive";
 
 const googleClient = new OAuth2Client(config.googleClientId);
 const authService = new AuthService(prisma, googleClient, config);
@@ -25,6 +26,7 @@ taskCommentRealtime = createTaskCommentRealtime(server, prisma, config);
 const host = config.nodeEnv === "production" ? "0.0.0.0" : "127.0.0.1";
 server.listen(config.port, host, () => {
   console.info(`Authentication API listening on http://localhost:${config.port}`);
+  if (config.nodeEnv === "production") startKeepAlive();
 });
 
 async function shutdown(): Promise<void> {
