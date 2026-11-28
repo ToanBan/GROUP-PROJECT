@@ -28,6 +28,9 @@ type AppDependencies = {
 export function createApp({ authService, prisma, config, taskCommentPublisher }: AppDependencies) {
   const app = express();
   app.disable("x-powered-by");
+  // Hosts like Render sit behind one reverse proxy: trust it so req.ip (used by the
+  // rate limiters) is the real client IP, not the proxy's shared one.
+  if (config.nodeEnv === "production") app.set("trust proxy", 1);
   app.use(helmet());
   app.use(cors({
     origin: config.clientOrigin,

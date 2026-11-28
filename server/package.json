@@ -8,6 +8,7 @@
     "dev:all": "concurrently --kill-others --names api,worker \"npm:dev\" \"npm:worker:dev\"",
     "build": "prisma generate && tsc -p tsconfig.build.json && node scripts/copy-presentation.js",
     "start": "node dist/index.js",
+    "start:all": "concurrently --kill-others --names api,worker \"npm:start\" \"npm:worker\"",
     "worker": "node dist/worker.js",
     "worker:dev": "tsx watch worker.ts",
     "typecheck": "tsc -p tsconfig.json --noEmit",
